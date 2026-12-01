@@ -1,5 +1,5 @@
 /* ================================================================== *
- *  PAR DE PUNTOS MÁS CERCANOS  —  Divide y Vencerás                   *
+ *  PAR DE PUNTOS MÁS CERCANOS  —  Divide y Vencerás                  *
  *                                                                     *
  *                                                                     *
  *  Clave para que sea eficiente la combinación                        *
