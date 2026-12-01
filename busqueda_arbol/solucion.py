@@ -17,3 +17,4 @@ if __name__ == "__main__":
             print(f"Valor {D} no esta en el arbol")
         else:
             print(f"Valor {D} encontrado en el indice {posicion}")
+ 
