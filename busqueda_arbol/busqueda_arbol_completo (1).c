@@ -4,7 +4,7 @@
  *  El arbol NO es de busqueda (no esta ordenado), asi que para        *
  *  hallar un valor hay que explorar AMBOS subarboles. Esto da el      *
  *  caso de divide y venceras con dos ramas.                           *
- *                                                                     *
+ *                                                                      *
  *                                                                     *
  *  El arbol se guarda en un ARREGLO (representacion de monticulo):    *
  *  para el nodo en el indice i,                                       *
