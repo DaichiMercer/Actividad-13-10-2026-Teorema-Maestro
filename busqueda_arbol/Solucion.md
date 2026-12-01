@@ -21,7 +21,7 @@ Otra opción es almacenar los valores en un árbol binario de búsqueda balancea
 | Vencer | Llama primero a buscar en el hijo izquierdo. Solo explora el derecho si el objetivo sigue pendiente. |
 | Combinar | Devuelve el índice izquierdo si hubo coincidencia. En otro caso devuelve el resultado derecho, que puede valer −1. Cuesta Θ(1). |
 
-## Prueba del adjunto
+## Prueba
 
 Con el arreglo [50, 30, 70, 10, 40, 60, 20], los índices se visitan en orden 0, 1, 3, 4, 2, 5, 6 hasta encontrar el objetivo.
 
