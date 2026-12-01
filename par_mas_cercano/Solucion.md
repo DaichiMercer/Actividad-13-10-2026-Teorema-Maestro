@@ -17,7 +17,7 @@ La recurrencia es T(n) = T(⌊n/2⌋) + T(⌈n/2⌉) + Θ(n), con T(n) = Θ(1) p
 | Vencer, dL y dR | Resuelve cada mitad y toma delta como la menor de sus dos distancias. |
 | Combinar, aux y la franja | Fusiona por Y y revisa los pares que podrían mejorar delta al cruzar el corte. Devuelve la menor distancia encontrada. |
 
-## Preguntas anotadas en el programa
+## Preguntas
 
 - **Costo de qsort.** En el análisis habitual se supone un ordenamiento por X de O(n log n). El estándar de C deja el algoritmo y su cota a la implementación. Un quicksort con particiones desfavorables puede tardar Θ(n²).
 - **Costo total de par_mas_cercano.** Es el costo del ordenamiento inicial más Θ(n log n) de rec. Con un ordenamiento de peor caso O(n log n), el total queda en Θ(n log n).
